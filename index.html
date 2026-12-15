@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d18">
+  <title>Wasza platforma gier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Strona główna">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" role="img">
+          <path d="M24 3.5 43 14.2v19.6L24 44.5 5 33.8V14.2L24 3.5Z" fill="none" stroke="currentColor" stroke-width="2.5"/>
+          <path d="m15 17 18 14M33 17 15 31" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="24" cy="24" r="4" fill="#9b8cff"/>
+        </svg>
+      </span>
+      <span class="brand-name">NAZWA<span>GRY</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Główna nawigacja">
+      <a class="nav-link active" href="#start">Start</a>
+      <a class="nav-link" href="#gry">Gry</a>
+      <a class="nav-link" href="#o-platformie">O platformie</a>
+    </nav>
+
+    <a class="top-button" href="#gry">Wybierz grę <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Otwórz menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="start">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> TWOJE MIEJSCE DO GRY</div>
+        <h1>Małe gry.<br><span>Wielka</span> zabawa.</h1>
+        <p class="hero-text">Wskakuj do świata szybkich pojedynków, łamigłówek i wyzwań. Wybierz grę i zacznij zabawę!</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#gry">Odkryj gry <span aria-hidden="true">→</span></a>
+          <a class="secondary-button" href="#o-platformie">Poznaj platformę</a>
+        </div>
+        <div class="hero-note"><span class="note-icon">✦</span> Bez pobierania. Grasz prosto w przeglądarce.</div>
+      </div>
+
+      <div class="hero-art" aria-label="Dekoracyjna grafika z symbolami gier">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="float-card float-card-x">×</div>
+        <div class="float-card float-card-o">○</div>
+        <div class="float-card float-card-star">✦</div>
+        <div class="hero-core">
+          <div class="core-ring"></div>
+          <div class="core-symbol">▶</div>
+          <div class="core-caption">PLAY<br><b>YOUR WAY</b></div>
+        </div>
+        <div class="art-label label-top">GOTOWI?</div>
+        <div class="art-label label-bottom">3 GRY NA START</div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap" aria-label="Informacje o platformie">
+      <div class="stat"><strong>01</strong><span>Jedno miejsce</span></div>
+      <div class="stat"><strong>03</strong><span>Gry na początek</span></div>
+      <div class="stat"><strong>∞</strong><span>Pomysłów na więcej</span></div>
+    </section>
+
+    <section class="games-section section-wrap" id="gry">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">WYBIERZ SWOJĄ ROZGRYWKĘ</div>
+          <h2>Strefa <span>gier</span></h2>
+          <p>Na początek trzy proste gry. Kolejne będziemy dodawać razem z Wami.</p>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="gameSearch" type="search" placeholder="Szukaj gry..." aria-label="Szukaj gry">
+        </label>
+      </div>
+
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card card-purple" data-search="kółko i krzyżyk tic tac toe strategia dwóch graczy">
+          <div class="card-top"><span class="game-tag">POJEDYNEK</span><span class="game-number">01</span></div>
+          <div class="game-art tic-art" aria-hidden="true">
+            <span class="tic-x">×</span><span class="tic-o">○</span><span class="tic-x small-x">×</span>
+          </div>
+          <div class="card-content">
+            <h3>Kółko i krzyżyk</h3>
+            <p>Klasyczny pojedynek dla dwóch osób. Kto pierwszy ułoży trzy znaki?</p>
+            <button class="play-button" data-game="tic">Graj teraz <span>→</span></button>
+          </div>
+        </article>
+
+        <article class="game-card card-blue" data-search="memory pamięć karty para">
+          <div class="card-top"><span class="game-tag">ŁAMIGŁÓWKA</span><span class="game-number">02</span></div>
+          <div class="game-art memory-art" aria-hidden="true">
+            <span>✦</span><span>?</span><span>●</span><span>?</span>
+          </div>
+          <div class="card-content">
+            <h3>Memory</h3>
+            <p>Odkrywaj karty, zapamiętuj położenie i znajdź wszystkie pary.</p>
+            <button class="play-button" data-game="memory">Graj teraz <span>→</span></button>
+          </div>
+        </article>
+
+        <article class="game-card card-pink" data-search="koło losowania wyzwania losowanie zadania">
+          <div class="card-top"><span class="game-tag">NA LUZIE</span><span class="game-number">03</span></div>
+          <div class="game-art wheel-art" aria-hidden="true">
+            <div class="wheel-visual"><span>★</span><span>✦</span><span>●</span><span>◆</span></div>
+            <div class="wheel-pointer"></div>
+          </div>
+          <div class="card-content">
+            <h3>Koło wyzwań</h3>
+            <p>Zakreć kołem i wylosuj zabawne zadanie dla siebie lub znajomych.</p>
+            <button class="play-button" data-game="wheel">Graj teraz <span>→</span></button>
+          </div>
+        </article>
+      </div>
+      <div class="empty-state" id="emptyState" hidden>Nie znaleziono gry. Spróbuj wpisać inną nazwę.</div>
+    </section>
+
+    <section class="about-section section-wrap" id="o-platformie">
+      <div class="about-icon">✧</div>
+      <div>
+        <div class="eyebrow">DOPIERO ZACZYNAMY</div>
+        <h2>To dopiero <span>pierwszy poziom.</span></h2>
+        <p>Ta platforma będzie rozwijać się razem z naszym zespołem. W planach są nowe gry, rankingi i możliwość wspólnej zabawy online.</p>
+      </div>
+      <a class="secondary-button" href="#gry">Zagraj w coś <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#"><span class="brand-name">NAZWA<span>GRY</span></span></a>
+    <p>Stworzone z pomysłem. Rozwijane wspólnie.</p>
+    <span>© <span id="year"></span> Wasz zespół</span>
+  </footer>
+
+  <div class="modal-backdrop" id="gameModal" hidden>
+    <section class="game-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Zamknij">×</button>
+      <div class="eyebrow">CZAS NA GRĘ</div>
+      <h2 id="modalTitle">Gra</h2>
+      <div id="gameArea"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
