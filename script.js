@@ -7,8 +7,8 @@
 // Wklej tutaj Project URL i klucz PUBLICZNY (publishable).
 // NIGDY nie wklejaj tutaj klucza secret ani service_role.
 
-const SUPABASE_URL = https://dtwzcprqfcglnasmidje.supabase.co/rest/v1/;
-const SUPABASE_PUBLIC_KEY = sb_publishable_SGCsdk_BdAF3f9L5jaP_zQ_NYSq2IaX;
+const SUPABASE_URL = "https://dtwzcprqfcglnasmidje.supabase.co/rest/v1/";
+const SUPABASE_PUBLIC_KEY = "sb_publishable_SGCsdk_BdAF3f9L5jaP_zQ_NYSq2IaX";
 
 let supabaseClient = null;
 
